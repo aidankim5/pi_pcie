@@ -1,0 +1,14 @@
+# Altium auto-generated files (rebuilt automatically, no need to version)
+History/
+__Previews/
+Project Logs for*/
+Project Outputs for*/
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.~*
+~$*
+
+# Raw vendor downloads (datasheet PDFs and library zips).
+# Everything the board needs is already copied into Libraries/pi_pcie.SchLib and .PcbLib.
+Libraries/Downloads/
