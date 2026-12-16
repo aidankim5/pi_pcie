@@ -117,6 +117,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=MJKFCXNR
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for pi_pcie\Design Rule Check - pi_pcie.html
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
